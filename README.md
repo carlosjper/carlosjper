@@ -2,9 +2,6 @@
 
 ¡Bienvenid@ a mi perfil de GitHub! 🚀  
 
-## About Me
-
-Actualmente estoy haciendo un **Bootcamp intensivo de Desarrollo Web Full Stack con IA (600h)** para potenciar mis conocimientos.
 
 ---
 
